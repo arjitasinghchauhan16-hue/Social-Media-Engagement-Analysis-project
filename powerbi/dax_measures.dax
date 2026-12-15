@@ -1,0 +1,110 @@
+// ============================================================================
+// DAX Measures for Sports & Entertainment Social Media Engagement Dashboard
+// ============================================================================
+
+Active Valid Posts =
+CALCULATE(
+    COUNTROWS(fact_post_engagement),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0
+)
+
+Zero View Posts =
+CALCULATE(
+    COUNTROWS(fact_post_engagement),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[is_zero_view] = 1
+)
+
+Deleted Posts =
+CALCULATE(
+    COUNTROWS(fact_post_engagement),
+    fact_post_engagement[is_deleted] = 1
+)
+
+Viral Outlier Posts =
+CALCULATE(
+    COUNTROWS(fact_post_engagement),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[is_viral_outlier] = 1
+)
+
+Total Views =
+CALCULATE(
+    SUM(fact_post_engagement[views]),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0
+)
+
+Total Interactions =
+CALCULATE(
+    SUM(fact_post_engagement[total_interactions]),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0
+)
+
+Weighted Engagement Rate (%) =
+DIVIDE(
+    [Total Interactions],
+    [Total Views],
+    BLANK()
+) * 100
+
+Median Engagement Rate (%) =
+CALCULATE(
+    MEDIAN(fact_post_engagement[engagement_rate_pct]),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0
+)
+
+Mean Engagement Rate (%) =
+CALCULATE(
+    AVERAGE(fact_post_engagement[engagement_rate_pct]),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0
+)
+
+Median ER (Excl Viral Outliers) =
+CALCULATE(
+    MEDIAN(fact_post_engagement[engagement_rate_pct]),
+    fact_post_engagement[is_deleted] = 0,
+    fact_post_engagement[views] > 0,
+    fact_post_engagement[is_viral_outlier] = 0
+)
+
+Content Type ER Rank =
+RANKX(
+    ALL(dim_content_type[content_type_name]),
+    [Median Engagement Rate (%)],
+    ,
+    DESC,
+    DENSE
+)
+
+Interaction Share Likes (%) =
+DIVIDE(
+    CALCULATE(SUM(fact_post_engagement[likes]), fact_post_engagement[is_deleted] = 0),
+    [Total Interactions],
+    BLANK()
+) * 100
+
+Interaction Share Comments (%) =
+DIVIDE(
+    CALCULATE(SUM(fact_post_engagement[comments]), fact_post_engagement[is_deleted] = 0),
+    [Total Interactions],
+    BLANK()
+) * 100
+
+Interaction Share Shares (%) =
+DIVIDE(
+    CALCULATE(SUM(fact_post_engagement[shares]), fact_post_engagement[is_deleted] = 0),
+    [Total Interactions],
+    BLANK()
+) * 100
+
+Interaction Share Saves (%) =
+DIVIDE(
+    CALCULATE(SUM(fact_post_engagement[saves]), fact_post_engagement[is_deleted] = 0),
+    [Total Interactions],
+    BLANK()
+) * 100

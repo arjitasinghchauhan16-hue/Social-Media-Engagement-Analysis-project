@@ -1,0 +1,11 @@
+post_id,platform,category,content_type,post_status,views,likes,comments,shares,saves,total_interactions,engagement_rate_pct,manual_formula_check,is_zero_view,is_deleted,is_viral_outlier,matches_python
+POST-00005,YouTube,Women's Cricket,Short Highlight Reel,published,48000,2100,185,340,255,2880,6.0,6.0,0,0,0,True
+POST-00010,YouTube,Pop Music & Tours,Behind-the-Scenes Vlog,published,36500,1980,240,195,310,2725,7.4658,7.4658,0,0,0,True
+POST-00015,YouTube,Tennis & Badminton,Live Q&A / Fan AMA,published,20000,1280,310,140,170,1900,9.5,9.5,0,0,0,True
+POST-00019,YouTube,Women's Cricket,Live Q&A / Fan AMA,published,0,0,0,0,0,0,,,1,0,0,True
+POST-00021,Instagram,Film & Awards,Static Poster / Carousel,published,15000,310,24,42,74,450,3.0,3.0,0,0,0,True
+POST-00026,YouTube,Women's Cricket,Short Highlight Reel,published,2450000,184000,14200,42500,29800,270500,11.0408,11.0408,0,0,1,True
+POST-00031,YouTube,Celebrity Interviews,Celebrity / Athlete Interview,published,50000,2250,190,310,250,3000,6.0,6.0,0,0,0,True
+POST-00043,TikTok,Dance & Choreography,Live Q&A / Fan AMA,deleted,,,254,542,484,,,,0,1,0,True
+POST-00051,TikTok,Dance & Choreography,Challenge & Trend Edit,published,64000,3520,280,620,700,5120,8.0,8.0,0,0,0,True
+POST-00061,YouTube,Football Highlights,Match / Event Breakdown,published,42500,1530,215,190,190,2125,5.0,5.0,0,0,0,True

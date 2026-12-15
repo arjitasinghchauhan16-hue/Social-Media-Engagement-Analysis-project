@@ -1,0 +1,58 @@
+{
+  "name": "Rose Plum Editorial",
+  "dataColors": [
+    "#6B2D5C",
+    "#C85A82",
+    "#4A8B8C",
+    "#E88D72",
+    "#D4A359",
+    "#9E5B8A",
+    "#73A9AD",
+    "#B8869B"
+  ],
+  "background": "#FFFDF9",
+  "foreground": "#2B2129",
+  "tableAccent": "#6B2D5C",
+  "good": "#4A8B8C",
+  "neutral": "#D4A359",
+  "bad": "#C85A82",
+  "maximum": "#6B2D5C",
+  "center": "#E88D72",
+  "minimum": "#FAF0F4",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#EEDFE6" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#6B2D5C" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFDF9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

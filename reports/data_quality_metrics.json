@@ -1,0 +1,113 @@
+{
+  "raw_rows": 1200,
+  "duplicates_removed": 15,
+  "deduplicated_rows": 1185,
+  "deleted_posts": 18,
+  "corrupted_posts": 3,
+  "zero_view_posts": 14,
+  "active_valid_posts": 1150,
+  "viral_outlier_posts": 10,
+  "typical_active_posts": 1140,
+  "viral_views_threshold": 500000.0,
+  "q1_views": 28363.75,
+  "q3_views": 76716.25,
+  "iqr_views": 48352.5,
+  "p99_views": 291418.23,
+  "overall_median_er_pct": 6.0964,
+  "overall_mean_er_pct": 6.4841,
+  "typical_mean_er_pct": 6.4265,
+  "viral_mean_er_pct": 13.0603,
+  "weighted_er_pct": 8.2108,
+  "total_active_views": 89502068,
+  "total_active_interactions": 7348813,
+  "best_day": "Saturday",
+  "best_day_median_er_pct": 7.6234,
+  "best_hour": 21,
+  "best_hour_median_er_pct": 7.8435,
+  "best_day_hour_slot": {
+    "day_name": "Saturday",
+    "post_hour": 21,
+    "post_count": 19,
+    "median_er_pct": 10.1069
+  },
+  "worst_day_hour_slot": {
+    "day_name": "Tuesday",
+    "post_hour": 9,
+    "post_count": 12,
+    "median_er_pct": 3.3295
+  },
+  "top_content_types": [
+    {
+      "content_type": "Live Q&A / Fan AMA",
+      "post_count": 112,
+      "total_views": 3866471,
+      "median_views": 18822.0,
+      "mean_er_pct": 10.1144,
+      "median_er_pct": 9.7555,
+      "rank_by_median_er": 1
+    },
+    {
+      "content_type": "Challenge & Trend Edit",
+      "post_count": 141,
+      "total_views": 17509211,
+      "median_views": 73855.0,
+      "mean_er_pct": 8.0222,
+      "median_er_pct": 7.9263,
+      "rank_by_median_er": 2
+    },
+    {
+      "content_type": "Behind-the-Scenes Vlog",
+      "post_count": 186,
+      "total_views": 10985219,
+      "median_views": 45025.0,
+      "mean_er_pct": 7.3675,
+      "median_er_pct": 7.2616,
+      "rank_by_median_er": 3
+    },
+    {
+      "content_type": "Celebrity / Athlete Interview",
+      "post_count": 114,
+      "total_views": 9642264,
+      "median_views": 60256.0,
+      "mean_er_pct": 6.0742,
+      "median_er_pct": 6.0697,
+      "rank_by_median_er": 4
+    },
+    {
+      "content_type": "Short Highlight Reel",
+      "post_count": 269,
+      "total_views": 32993188,
+      "median_views": 69105.0,
+      "mean_er_pct": 6.0379,
+      "median_er_pct": 5.7656,
+      "rank_by_median_er": 5
+    },
+    {
+      "content_type": "Match / Event Breakdown",
+      "post_count": 172,
+      "total_views": 10496156,
+      "median_views": 51217.5,
+      "mean_er_pct": 5.4211,
+      "median_er_pct": 5.4432,
+      "rank_by_median_er": 6
+    },
+    {
+      "content_type": "Podcast / Talk Clip",
+      "post_count": 79,
+      "total_views": 2567220,
+      "median_views": 30424.0,
+      "mean_er_pct": 4.3488,
+      "median_er_pct": 4.2936,
+      "rank_by_median_er": 7
+    },
+    {
+      "content_type": "Static Poster / Carousel",
+      "post_count": 77,
+      "total_views": 1442339,
+      "median_views": 15251.0,
+      "mean_er_pct": 2.9846,
+      "median_er_pct": 2.8739,
+      "rank_by_median_er": 8
+    }
+  ]
+}

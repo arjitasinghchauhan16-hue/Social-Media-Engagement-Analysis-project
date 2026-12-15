@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Power BI temp / cache files
+*.pbit~
+*.pbix~
+
+# Oracle SQL*Loader logs & bad files
+sql/oracle/*.log
+sql/oracle/*.bad
+sql/oracle/*.dsc
+sql/oracle/ctl/*.log
+sql/oracle/ctl/*.bad
